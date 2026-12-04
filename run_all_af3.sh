@@ -7,8 +7,8 @@ set -u
 
 M=16                                   # number of concurrent processes
 JSON_DIR="pair_json"                   # directory of input JSONs
-OUT_DIR="Arath_chlo_ppi"               # parent output directory
-AF3="/home/wuj/data/tools/alphafold3/run_alphafold.py"
+OUT_DIR="ppi_dir"               # parent output directory
+AF3="/path/alphafold3/run_alphafold.py"
 JAX_CACHE="/tmp/jax_af3_cache"
 
 mkdir -p "$OUT_DIR" "$JAX_CACHE"

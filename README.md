@@ -19,6 +19,36 @@ expects.
 
 ---
 
+## Environments
+
+PairedAF3 spans two separate conda environments (adjust the paths to your own
+setup).
+
+### 1. ColabFold environment — used in Phase 1
+
+Runs the modified `colabfold_search` (`search.py`). This environment provides
+the `colabfold` Python package (`colabfold.input` / `colabfold.utils`) that
+`search.py` imports. The `mmseqs` binary is provided externally via `--mmseqs`.
+
+```bash
+source /path/to/colabfold-conda/bin/activate
+```
+
+### 2. AlphaFold 3 environment — used in Phase 3
+
+Runs AlphaFold 3 inference (`run_alphafold.py`) and provides `mmseqs`.
+
+```bash
+source /path/to/miniconda3/envs/af3/bin/activate
+```
+
+### Phase 2 — no environment required
+
+`combine_pair.py` and `single_protein_json.py` are pure standard-library Python
+and run with any Python 3 interpreter.
+
+---
+
 ## Workflow
 
 ### Phase 1 — single-chain MSA (+ taxonomy)
@@ -43,7 +73,8 @@ python search.py \
 
 - `search.py` is run directly with Python (no need to overwrite the installed
   `colabfold_search`); it reuses the installed `colabfold` package for imports.
-  Activate the colabfold conda environment before running it.
+  Run it inside the **ColabFold environment** (see
+  [Environments](#environments)).
 
 ### Phase 2 — build pair inputs
 
@@ -66,6 +97,9 @@ SEQA:SEQB
   shared.
 
 ### Phase 3 — run AlphaFold3
+
+Run inside the **AlphaFold 3 environment** (see
+[Environments](#environments)).
 
 ```bash
 python /path/to/alphafold3/run_alphafold.py \

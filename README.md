@@ -27,7 +27,7 @@ expects.
 PairedAF3 spans two separate conda environments (adjust the paths to your own
 setup).
 
-### 1. ColabFold environment — used in Phase 1
+### 1. ColabFold environment — used in Phase 1  <https://github.com/sokrypton/ColabFold>
 
 Runs the modified `colabfold_search` (`search.py`). This environment provides
 the `colabfold` Python package (`colabfold.input` / `colabfold.utils`) that
@@ -37,7 +37,7 @@ the `colabfold` Python package (`colabfold.input` / `colabfold.utils`) that
 source /path/to/colabfold-conda/bin/activate
 ```
 
-### 2. AlphaFold 3 environment — used in Phase 3
+### 2. AlphaFold 3 environment — used in Phase 3  <https://github.com/google-deepmind/alphafold3>
 
 Runs AlphaFold 3 inference (`run_alphafold.py`) and provides `mmseqs`.
 

@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.log
+out_msa/
+pair_json/
+single_json/

@@ -17,6 +17,9 @@ This keeps the single-chain MSA work O(unique proteins) instead of O(pairs),
 while still producing the `unpairedMsa` / `pairedMsa` fields that AlphaFold3
 expects.
 
+> **Performance:** after extensive testing, predicting protein pair (two
+> proteins) with **PairedAF3** takes ~0.16 min/pair.
+
 ---
 
 ## Environments

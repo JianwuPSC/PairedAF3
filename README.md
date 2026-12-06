@@ -109,7 +109,9 @@ python /path/to/alphafold3/run_alphafold.py \
     --json_path pair_json/<id>.json \
     --output_dir out/ \
     --run_data_pipeline false
+```
 or
+```bash
 python /path/to/alphafold3/run_alphafold.py \
     --input_dir pair_json/ \
     --output_dir out/ \

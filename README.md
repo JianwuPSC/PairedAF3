@@ -1,6 +1,6 @@
 # PairedAF3
 
-Efficient AlphaFold3 structure prediction for large numbers of protein pairs.
+## Efficient AlphaFold3 structure prediction for large numbers of protein pairs.
 
 When you have thousands of protein pairs to predict with AlphaFold3, the
 bottleneck is usually the MSA search: running `colabfold_search` once per pair

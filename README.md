@@ -107,7 +107,12 @@ Run inside the **AlphaFold 3 environment** (see
 ```bash
 python /path/to/alphafold3/run_alphafold.py \
     --json_path pair_json/<id>.json \
-    --output_dir out/<id> \
+    --output_dir out/ \
+    --run_data_pipeline false
+or
+python /path/to/alphafold3/run_alphafold.py \
+    --input_dir pair_json/ \
+    --output_dir out/ \
     --run_data_pipeline false
 ```
 

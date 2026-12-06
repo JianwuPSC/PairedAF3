@@ -153,13 +153,16 @@ protenix pred -i protenix_input/input.json -o protenix_output \
 
 ## Environments
 
-| Step | Environment |
-|------|-------------|
-| Step 1 (`search.py`) | ColabFold conda env (provides the `colabfold` package) |
-| Step 2 (`combine_*.py`) | any Python 3 (pure stdlib) |
-| Step 3 AF3 | AlphaFold3 env (`run_alphafold.py`) |
-| Step 3 Boltz | Boltz env (`boltz` CLI) |
-| Step 3 Protenix | Protenix env (`protenix` CLI) |
+Each step depends on a specific upstream tool. Install and set up these
+repositories/environments first:
+
+| Step | Upstream tool | Repository | Command / env |
+|------|---------------|------------|---------------|
+| Step 1 (`search.py`) | ColabFold | <https://github.com/sokrypton/ColabFold> | colabfold conda env (provides the `colabfold` package) |
+| Step 2 (`combine_*.py`) | — | — | any Python 3 (pure stdlib) |
+| Step 3 (AF3) | AlphaFold3 | <https://github.com/google-deepmind/alphafold3> | `run_alphafold.py` |
+| Step 3 (Boltz) | Boltz | <https://github.com/jwohlwend/boltz> | `boltz` CLI |
+| Step 3 (Protenix) | Protenix | <https://github.com/bytedance/Protenix> | `protenix` CLI |
 
 ## Notes
 

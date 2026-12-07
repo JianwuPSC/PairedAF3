@@ -14,7 +14,7 @@ import argparse
 import subprocess
 import sys
 import os
-os.environ["PYTHONPATH"] = os.path.expanduser("/home/wuj/data/tools/paired_af3/boltz_patched")
+os.environ["PYTHONPATH"] = os.path.expanduser("./boltz_patched")
 
 def main():
     ap = argparse.ArgumentParser(description="Batch Boltz structure prediction")

@@ -49,7 +49,7 @@ Run the modified `colabfold_search` (`search.py`) once over all unique proteins
 python search.py \
     --mmseqs /path/to/mmseqs \
     all_proteins.fa /path/to/colabfold_databases out_msa \
-    --gpu 1 --db-load-mode 2 --export-taxonomy 1
+    --gpu 1 --db-load-mode 1 --export-taxonomy 1
 ```
 
 - `all_proteins.fa` is a normal single-protein FASTA (no `:`), one entry per
